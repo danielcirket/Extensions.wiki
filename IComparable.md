@@ -1,5 +1,3 @@
-## IComparableExtensions
-
 #### Clamp
 ```c#
 T Clamp<T>(this T source, T min, T max)
