@@ -1,5 +1,3 @@
-## IEnumerable
-
 #### DoesNotContain
 ```c#
 bool DoesNotContain<T>(this IEnumerable<T> source, T item)
