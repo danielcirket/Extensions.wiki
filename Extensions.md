@@ -1,6 +1,3 @@
-# Extensions
-Collection of useful C# Extension Methods
-
 #### Table of Contents
 1. [DateTime](https://github.com/danielcirket/Extensions/wiki/DateTime)
 2. [Dictionary](https://github.com/danielcirket/Extensions/wiki/Dictionary)
