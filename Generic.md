@@ -1,5 +1,3 @@
-## Generic
-
 #### IsAnyOf
 ```c#
 bool IsAnyOf<T>(this T source, params T[] list)
