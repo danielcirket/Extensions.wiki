@@ -1,5 +1,3 @@
-## DateTime
-
 #### IsWorkingDay
 ```c#
 bool IsWorkingDay(this DateTime source)
