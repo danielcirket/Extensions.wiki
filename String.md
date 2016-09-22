@@ -1,5 +1,3 @@
-## String
-
 #### HasValue
 ```c#
 bool HasValue(this string source)
