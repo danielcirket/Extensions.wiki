@@ -1,5 +1,3 @@
-## ICollection
-
 #### UpdateCollection
 ```c#
 void UpdateCollection<T>(this ICollection<T> source, ICollection<T> updatedCollection)
