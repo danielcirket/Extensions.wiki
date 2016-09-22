@@ -1,5 +1,3 @@
-## Dictionary
-
 #### KeysNotIn
 ```c#
 IDictionary<TKey, TValue> KeysNotIn<TKey, TValue>(this IDictionary<TKey, TValue> source, IDictionary<TKey, TValue> destination)
