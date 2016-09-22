@@ -1,5 +1,3 @@
-## StringBuilder
-
 #### TrimEnd
 ```c#
 StringBuilder TrimEnd(this StringBuilder source)
