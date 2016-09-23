@@ -24,3 +24,9 @@ int result = x.Clamp(9, 10);
 // result = 9
 ```
 
+#### IsBetween
+```c#
+bool IsBetween<T>(this T source, T min, T max, bool inclusive = true)
+```
+
+Returns true if the value is between the min and max. If the value is on the boundary and inclusive is true then the result will be true, if inclusive is set to false then will return false
