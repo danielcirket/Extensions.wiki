@@ -87,3 +87,29 @@ IEnumerable<T> NotIn<T, TKey>(this IEnumerable<T> source, IEnumerable<T> list, F
 ```
 
 Returns an IEnumerable<T> where the items in source do NOT exist in the supplied list. You can also pass a key selector if required.
+
+#### ToString
+```c#
+string ToString(this IEnumerable<T> source, IEnumerable<T> list, string separator);=
+string ToString(this IEnumerable<T> source, IEnumerable<T> list, Func<T, string> valueSelector, string separator)
+```
+
+Returns a string containing each item separated by your supplied separator. You can also supply a func to return the string value from the item.
+
+##### Example:
+
+```c#
+
+var list = new List<int> { 1, 2, 3, 4, 5 };
+
+var result = list.ToString(", ");
+
+// result -> "1, 2, 3, 4, 5";
+
+var list = new List<Person> { ... };
+
+var result = list.ToString(person => $"Id: {person.Id} - Name: {person.FirstName} {person.LastName}", ", ");
+
+// result -> "Id: 1 - Name: John Smith, Id: 2 - Name: Jane Doe";
+
+```
