@@ -21,12 +21,14 @@ Returns the next working day after the supplied date
 
 #### MonthsBetween
 ```c#
+int MonthsBetween(this DateTime source)
 int MonthsBetween(this DateTime source, DateTime comparison)
 ```
 Returns the number of months between the two dates
 
 #### YearsBetween
 ```c#
+int MonthsBetween(this DateTime source)
 int YearsBetween(this DateTime source, DateTime comparison)
 ```
 Returns the number of years between the two dates
