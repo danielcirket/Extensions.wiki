@@ -25,6 +25,12 @@ int MonthsBetween(this DateTime source, DateTime comparison)
 ```
 Returns the number of months between the two dates
 
+#### YearsBetween
+```c#
+int YearsBetween(this DateTime source, DateTime comparison)
+```
+Returns the number of years between the two dates
+
 #### ToReadableTime
 ```c#
 string ToReadableTime(this DateTime source)
