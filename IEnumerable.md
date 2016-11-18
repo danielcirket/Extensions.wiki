@@ -90,7 +90,7 @@ Returns an IEnumerable<T> where the items in source do NOT exist in the supplied
 
 #### ToString
 ```c#
-string ToString(this IEnumerable<T> source, IEnumerable<T> list, string separator);=
+string ToString(this IEnumerable<T> source, IEnumerable<T> list, string separator)
 string ToString(this IEnumerable<T> source, IEnumerable<T> list, Func<T, string> valueSelector, string separator)
 ```
 
